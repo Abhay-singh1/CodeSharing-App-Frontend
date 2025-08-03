@@ -2,7 +2,7 @@ import './App.css';
 import svg from './assets/NoteCodeLogo.svg'
 import shareIcon from './assets/Share.svg'
 import axios from 'axios'
-import Editor, { DiffEditor, useMonaco, loader } from '@monaco-editor/react';
+import Editor from '@monaco-editor/react';
 import {useState, useRef, useEffect} from 'react'
 import { v4 as uuidv4 } from 'uuid';  
 import { ToastContainer, toast, Bounce  } from 'react-toastify';
@@ -37,7 +37,7 @@ function App() {
 
 
   useEffect(()=>{
-    if(window.location.pathname != '/'){
+    if(window.location.pathname !== '/'){
       SetID(window.location.pathname.replace("/", ""))
       setFunctionCall('put')
       setIsDisabled(true)
@@ -144,7 +144,7 @@ function App() {
               <option value="vs-dark">🌑 Dark</option>
             </select>
           </div>
-          <button onClick={functionCall==="post" ? postCode : putCode} style={{backgroundColor: isDisabled ? 'lightgrey': "#406AFF"}} disabled={isDisabled} className='share-btn'> <img src={shareIcon} /> Share</button>
+          <button onClick={functionCall==="post" ? postCode : putCode} style={{backgroundColor: isDisabled ? 'lightgrey': "#406AFF"}} disabled={isDisabled} className='share-btn'> <img src={shareIcon} alt="icon" /> Share</button>
         </div>
       </div>
     </div>
