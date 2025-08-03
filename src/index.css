@@ -1,13 +1,7 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body{
+    font-family: "Outfit", sans-serif;
+    margin:0;
+    /* padding: 3% 0%; */
+    background: #925bc2;
+    background: linear-gradient(90deg, rgba(146, 91, 194, 0.71) 0%, rgba(105, 66, 235, 1) 100%);
 }
